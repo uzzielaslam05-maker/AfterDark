@@ -9,6 +9,10 @@
   <a href="https://uzzielaslam05-maker.github.io/AfterDark/"><b>Open the live app</b></a>
 </p>
 
+<p align="center">
+  <img src="docs/screenshot.png" alt="AfterDark comparing three routes at night, with scores, a score breakdown and activity dots on a dark map" width="100%">
+</p>
+
 ---
 
 ## What it does
